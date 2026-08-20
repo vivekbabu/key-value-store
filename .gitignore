@@ -1,0 +1,13 @@
+target/
+.jqwik-database
+.jqwik-database/
+*.class
+.DS_Store
+.idea/
+*.iml
+.vscode/
+data/
+*.log
+*.snap
+*.snap.tmp
+jkv.lock
